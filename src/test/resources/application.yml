@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:vigiaboe-test;DB_CLOSE_DELAY=-1
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+vigia:
+  seed-demo: false
+  boe:
+    base-url: https://www.boe.es/datosabiertos/api
+  scheduler:
+    enabled: false
+    cron: "0 30 7 * * MON-FRI"

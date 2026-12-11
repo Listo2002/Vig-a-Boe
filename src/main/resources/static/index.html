@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vigía BOE — qué ha cambiado en el BOE</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div><h1>🔭 Vigía BOE</h1><p>Ingesta del sumario del BOE, versionado, diffs y alertas por palabra clave.</p></div>
+  <div class="actions">
+    <button id="seedBtn">Cargar demo</button>
+    <button id="ingestBtn">Ingerir BOE de hoy</button>
+  </div>
+</header>
+<p class="notice">Los datos marcados como <strong>demo</strong> son ficticios y sirven para ver versiones y diffs sin esperar a un cambio real.</p>
+<main>
+  <section class="card"><h2>Alertas <span id="unread" class="badge"></span></h2><ul id="alerts" class="list"></ul></section>
+  <section class="card">
+    <h2>Vigilancias</h2>
+    <form id="watchForm"><input id="watchTerm" placeholder="Ej.: subvenciones, vivienda, oposiciones" required minlength="2">
+    <button>Añadir</button></form>
+    <ul id="watches" class="list"></ul>
+  </section>
+  <section class="card wide">
+    <h2>Disposiciones recientes</h2>
+    <input id="search" placeholder="Buscar por título, departamento o identificador…">
+    <ul id="entries" class="list"></ul>
+  </section>
+  <section class="card wide" id="detailCard" hidden>
+    <h2 id="detailTitle"></h2><p id="detailMeta" class="muted"></p>
+    <div id="versions"></div>
+  </section>
+  <section class="card wide"><h2>Ingestas</h2><ul id="runs" class="list"></ul></section>
+</main>
+<footer>Fuente real: API de datos abiertos del BOE. Proyecto de portfolio de Javier Escudero; sin afiliación con la AEBOE.</footer>
+<script src="app.js"></script>
+</body></html>

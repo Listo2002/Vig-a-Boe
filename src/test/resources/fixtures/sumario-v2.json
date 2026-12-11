@@ -1,0 +1,12 @@
+{"status":{"code":"200","text":"ok"},"data":{"sumario":{
+ "metadatos":{"publicacion":"BOE","fecha_publicacion":"20261211"},
+ "diario":[{"numero":"299","sumario_diario":{"identificador":"BOE-S-DEMO-299"},
+  "seccion":[
+   {"codigo":"3","nombre":"III. Otras disposiciones","departamento":[
+     {"codigo":"9001","nombre":"MINISTERIO FICTICIO DE VIVIENDA","epigrafe":[
+       {"nombre":"Subvenciones","item":[
+         {"identificador":"BOE-DEMO-2026-001","titulo":"Resolución ficticia por la que se convocan subvenciones para rehabilitación de vivienda. Plazo de solicitud ampliado: 45 días naturales. Corrección de errores.","url_html":"https://www.boe.es/ejemplo-ficticio/001","url_pdf":{"texto":"https://www.boe.es/ejemplo-ficticio/001.pdf"},"url_xml":"https://www.boe.es/ejemplo-ficticio/001.xml"},
+         {"identificador":"BOE-DEMO-2026-002","titulo":"Orden ficticia de bases reguladoras de ayudas al alquiler joven.","url_html":"https://www.boe.es/ejemplo-ficticio/002","url_pdf":{"texto":"https://www.boe.es/ejemplo-ficticio/002.pdf"},"url_xml":"https://www.boe.es/ejemplo-ficticio/002.xml"},
+         {"identificador":"BOE-DEMO-2026-004","titulo":"Extracto ficticio de subvenciones para comunidades de propietarios en materia de accesibilidad.","url_html":"https://www.boe.es/ejemplo-ficticio/004","url_pdf":{"texto":"https://www.boe.es/ejemplo-ficticio/004.pdf"},"url_xml":"https://www.boe.es/ejemplo-ficticio/004.xml"}
+       ]}]}]}
+  ]}]}}}
